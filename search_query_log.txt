@@ -1,0 +1,88 @@
+=============================================================================
+PRISMA-S LITERATURE SEARCH QUERY LOG
+Manuscript: Chaotic and Perception-Aware Coverage Path Planning for Autonomous
+            Robots: A Scoping Review, Taxonomy, and Research Agenda
+Author:     Soufiane Jdaba (UESTC)
+Cut-off:    2026-12-12 (2026 Year-to-Date)
+=============================================================================
+
+1. PROTOCOL & PEER-REVIEW STATUS
+-----------------------------------------------------------------------------
+- A priori external protocol registration (PRISMA-ScR Item 5): None
+- Formal search peer review (e.g., PRESS):                     None
+- Languages included:                                          English
+- Date window:                                                 2015-01-01 to 2026-12-12 (YTD)
+- Document types:                                              Journal articles & conference papers
+
+2. IEEE XPLORE SEARCH STRATEGY (Execution Date: 2026-12-12)
+-----------------------------------------------------------------------------
+Interface: IEEE Xplore Advanced Search -> Command Search
+Field:     "All Metadata"
+Filters:   Publication Years: 2015-2026 | Content Types: Journals, Magazines, Conferences | Language: English
+
+[IEEE-A] Chaotic & Unpredictable Coverage Path Planning:
+("All Metadata":"chaotic path planning" OR "All Metadata":"chaotic coverage" OR "All Metadata":"chaotic mobile robot" OR "All Metadata":"multi-scroll" OR "All Metadata":"unpredictable patrol") AND ("All Metadata":"coverage" OR "All Metadata":"surveillance" OR "All Metadata":"exploration" OR "All Metadata":"mobile robot")
+
+[IEEE-B] Perception-Aware Exploration & Active SLAM:
+("All Metadata":"perception-aware" OR "All Metadata":"active vision" OR "All Metadata":"active SLAM" OR "All Metadata":"feature-limited") AND ("All Metadata":"coverage" OR "All Metadata":"exploration" OR "All Metadata":"yaw planning" OR "All Metadata":"trajectory generation") AND ("All Metadata":"monocular" OR "All Metadata":"visual odometry" OR "All Metadata":"SLAM")
+
+[IEEE-C] Blur-Aware VO, Exposure Control & Smooth Visual Control:
+("All Metadata":"motion blur" OR "All Metadata":"exposure control" OR "All Metadata":"visual tracking continuity" OR "All Metadata":"bumpless") AND ("All Metadata":"visual odometry" OR "All Metadata":"SLAM" OR "All Metadata":"visual servoing") AND ("All Metadata":"mobile robot" OR "All Metadata":"UAV")
+
+[IEEE-D] Multi-Robot Chaos & Embedded / DSP Realization:
+("All Metadata":"chaotic" AND "All Metadata":"mobile robot") AND ("All Metadata":"DSP" OR "All Metadata":"FPGA" OR "All Metadata":"embedded" OR "All Metadata":"microcontroller" OR "All Metadata":"synchronization")
+
+IEEE Xplore Combined Raw Retrieval (Blocks A-D):               123 records
+IEEE Xplore Retained After Cross-Database Deduplication:       123 records
+  - Retained in Screening Queue by Thematic Export Batch:
+      Perception-Aware / Active SLAM batch:                     63 records (39 included in Cluster B)
+      Blur / Exposure / Visual Tracking batch:                  40 records (18 included in Cluster C)
+      Chaotic CPP + Multi-Robot / Embedded batch:               20 records (12 included in Cluster A; 8 in Cluster D)
+  - IEEE Xplore Included After Screening:                       77 records (A: 12, B: 39, C: 18, D: 8)
+
+3. SCOPUS SEARCH STRATEGY (Execution Date: 2026-12-12)
+-----------------------------------------------------------------------------
+Interface: Scopus Advanced Document Search
+Field:     TITLE-ABS-KEY(...)
+Filters:   PUBYEAR > 2014 AND PUBYEAR < 2027 AND LANGUAGE(english) AND (DOCTYPE(ar) OR DOCTYPE(cp))
+
+[SCOPUS-A] Chaotic & Unpredictable Coverage Path Planning:
+TITLE-ABS-KEY(("chaotic path planning" OR "chaotic coverage" OR "chaotic mobile robot" OR "multi-scroll" OR "unpredictable patrol") AND ("coverage" OR "surveillance" OR "exploration" OR "mobile robot")) AND PUBYEAR > 2014 AND PUBYEAR < 2027 AND LANGUAGE(english) AND (DOCTYPE(ar) OR DOCTYPE(cp))
+
+[SCOPUS-B] Perception-Aware Exploration & Active SLAM:
+TITLE-ABS-KEY(("perception-aware" OR "active vision" OR "active SLAM" OR "feature-limited") AND ("coverage" OR "exploration" OR "yaw planning" OR "trajectory generation") AND ("monocular" OR "visual odometry" OR "SLAM")) AND PUBYEAR > 2014 AND PUBYEAR < 2027 AND LANGUAGE(english) AND (DOCTYPE(ar) OR DOCTYPE(cp))
+
+[SCOPUS-C] Blur-Aware VO, Exposure Control & Smooth Visual Control:
+TITLE-ABS-KEY(("motion blur" OR "exposure control" OR "visual tracking continuity" OR "bumpless") AND ("visual odometry" OR "SLAM" OR "visual servoing") AND ("mobile robot" OR "UAV")) AND PUBYEAR > 2014 AND PUBYEAR < 2027 AND LANGUAGE(english) AND (DOCTYPE(ar) OR DOCTYPE(cp))
+
+[SCOPUS-D] Multi-Robot Chaos & Embedded / DSP Realization:
+TITLE-ABS-KEY(("chaotic" AND "mobile robot") AND ("DSP" OR "FPGA" OR "embedded" OR "microcontroller" OR "synchronization")) AND PUBYEAR > 2014 AND PUBYEAR < 2027 AND LANGUAGE(english) AND (DOCTYPE(ar) OR DOCTYPE(cp))
+
+Scopus Combined Raw Retrieval (Blocks A-D):                    234 records
+Scopus Unique Records After Cross-Database Deduplication:      144 records (90 duplicates removed across raw exports)
+  - Retained in Screening Queue by Thematic Export Batch:
+      Perception-Aware / Active SLAM batch:                     46 records (20 included in Cluster B)
+      Blur / Exposure / Visual Tracking batch:                  37 records (17 included in Cluster C)
+      Chaotic CPP + Multi-Robot / Embedded batch:               61 records (29 included in Cluster A; 13 in Cluster D)
+  - Scopus Included After Screening:                            79 records (A: 29, B: 20, C: 17, D: 13)
+
+4. COMBINED PRISMA FLOW ACCOUNTING
+-----------------------------------------------------------------------------
+Total raw database records retrieved:                          357 (IEEE: 123, Scopus: 234)
+Duplicates removed by ingest_exports.py (DOI + title norm.):    90
+Unique database records screened (0 missing abstracts):        267
+Database records excluded (see screening_log.csv):             111
+  - E1 (Proceedings covers / editorials / book front matter):   11
+  - E2 (Pure circuits / memristors / encryption, no robot nav): 18
+  - E3 (Out-of-scope domains: underwater/space/WSN/legged):     37
+  - E4 (Off-topic SLAM/nav lacking coverage/blur/active focus): 26
+  - E5 (Borderline adjudication: superseded conf / off-scope):  19 (out of 21 borderline; 2 promoted: P0017, P0194)
+Database publications included in evidence corpus:             156 (IEEE: 77, Scopus: 79)
+Backward/forward citation-snowballing publications included:    16 (Cluster A: 7, Cluster B: 3, Cluster C: 6)
+FINAL EVIDENCE CORPUS TOTAL:                                   172 publications (159 primary studies; 13 reviews/tutorials)
+
+NOTE ON SUPPORTING NON-CORPUS REFERENCES:
+Five additional cited references are retained outside the n=172 evidence corpus:
+  - 3 PRISMA methodological references (Tricco et al. 2018; Rethlefsen et al. 2021; Page et al. 2021)
+  - 2 general control-theory references supporting Section VI-D Design Requirement 3
+    (Leith & Leithead 2000 on gain scheduling; Zaccarian & Teel 2002 on bumpless transfer)
