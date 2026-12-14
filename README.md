@@ -1,5 +1,6 @@
 # Chaotic and Perception-Aware Coverage Path Planning for Autonomous Robots: Supplementary Reproducibility Package
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25173392.svg)](https://doi.org/10.5281/zenodo.25173392)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -83,12 +84,14 @@ To independently audit the `0/43` Cluster A joint-integration result:
 If you use this evidence matrix, codebook, or ingestion pipeline in your research, please cite the accompanying scoping review (or use GitHub's **"Cite this repository"** button):
 
 ```bibtex
-@misc{jdaba2026chaotic_perception_cpp_data,
+@dataset{jdaba2026chaotic_perception_cpp_data,
   author       = {Jdaba, Soufiane},
   title        = {Supplementary Reproducibility Package: Chaotic and Perception-Aware Coverage Path Planning for Autonomous Robots},
   year         = {2026},
-  institution  = {University of Electronic Science and Technology of China (UESTC)},
-  note         = {Scoping review dataset (n = 172 evidence publications; 159 primary studies)}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25173392},
+  url          = {https://doi.org/10.5281/zenodo.25173392},
+  note         = {GitHub: https://github.com/Zagreus17/chaotic-perception-aware-cpp-scoping-review (n = 172 evidence publications; 159 primary studies)}
 }
 ```
 
